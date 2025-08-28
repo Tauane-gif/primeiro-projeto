@@ -1,0 +1,29 @@
+img{
+    width: 30px;
+    height: 30px;
+}
+
+h2{
+    color:purple;
+    background-color:violet;
+}
+
+table{
+    border: 1px solid; 
+    border-collapse:collapse;
+    width: 75%;
+}
+th{
+    border-bottom: 1px solid;
+    background-color: violet;
+    color:black;
+}
+
+tr:hover{
+    background-color: darkmagenta;
+    color:azure;
+}
+
+td:nth-child(n+3):nth-child(-n+11){
+    text-align: center;
+}
